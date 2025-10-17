@@ -21,7 +21,6 @@ services:
       - ${PHP_PORT:-9000}
     depends_on:
       - pgsql
-      - pgsql2
 
   httpd:
     build:
