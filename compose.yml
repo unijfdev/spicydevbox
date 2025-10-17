@@ -6,7 +6,7 @@ services:
       POSTGRES_USER: ${POSTGRES_USER}
       POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
     volumes:
-      - ${POSTGRES_VOLUMEN}:/var/lib/postgresql/data
+      - postgres-data:/var/lib/postgresql/data
     ports:
       - ${POSTGRES_PORT:-5432}:5432
 
@@ -34,4 +34,5 @@ services:
     depends_on:
       - php
 
-volumes: {}
+volumes:
+  postgres-data:
