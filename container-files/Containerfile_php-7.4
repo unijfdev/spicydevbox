@@ -1,6 +1,9 @@
 #   Imagen
 FROM php:7.4.33-fpm
 
+ARG USER_ID=1000
+ARG GROUP_ID=1000
+
 RUN echo 'deb http://archive.debian.org/debian buster main contrib non-free' > /etc/apt/sources.list && \
     echo 'deb http://archive.debian.org/debian-security buster/updates main contrib non-free' >> /etc/apt/sources.list && \
     echo 'Acquire::Check-Valid-Until "false";' > /etc/apt/apt.conf.d/99-no-check && \

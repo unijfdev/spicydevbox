@@ -20,6 +20,7 @@
 
 #--- BOX CONFIGS
 BOX_DIR=./box
+NETWORK_NAME=spicynetwork
 #---
 
 

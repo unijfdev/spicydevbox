@@ -1,0 +1,14 @@
+services:
+  pgsql2:
+    image: postgres:${POSTGRES_VERSION_2}
+    container_name: "pgsql2"
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER_2}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD_2}
+    volumes:
+      - postgres-data-2:/var/lib/postgresql/data
+    ports:
+      - ${POSTGRES_PORT_2:-5433}:5432
+
+volumes:
+  postgres-data-2:
